@@ -4,7 +4,7 @@ Load an application using the environement variable `PLASTER_URI`.
 
 import importlib.metadata
 import os
-from typing import Any, Union
+from typing import Any
 
 import plaster
 
@@ -12,7 +12,7 @@ WSGIApp = Any
 __version__ = importlib.metadata.version("plasted")
 
 
-def load_app(plaster_uri: Union[str, None]) -> WSGIApp:
+def load_app(plaster_uri: str | None) -> WSGIApp:
     if plaster_uri is None:
         raise LookupError("missing environment variable PLASTER_URI")
 
