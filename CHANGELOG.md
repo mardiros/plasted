@@ -1,3 +1,9 @@
+## 2.0.0 - Released on 2026-12-17
+
+* Drop support of python 3.9, 3.10
+* Update CI for testing 3.13, 3.14 and 3.15
+* Use ty for type checking.
+
 ## 1.0.0 - Released on 2024-11-02
 
 * Initial stable release
