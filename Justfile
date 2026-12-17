@@ -4,13 +4,19 @@ default_unittest_suite := 'tests'
 install:
     uv sync --group dev
 
+update:
+    uv sync --all-groups
+
+upgrade:
+    uv sync --all-groups --upgrade
+
 lint:
     uv run ruff check .
 
 typecheck:
-    poetry run mypy src
+    uv run ty check src/ tests/
 
-test: lint unittest
+test: lint typecheck unittest
 
 unittest test_suite=default_unittest_suite:
     uv run pytest -sxv {{test_suite}}
@@ -37,6 +43,7 @@ cov test_suite=default_unittest_suite:
 fmt:
     uv run ruff check --fix .
     uv run ruff format src tests
+    uv run ty check --fix src tests
 
 release major_minor_patch: test && changelog
     #! /bin/bash
