@@ -5,7 +5,7 @@ description = "A WSGI app maded from a PLASTER_URI environment variable."
 authors = [{ name = "Guillaume Gauvrit", email = "guillaume@gauvr.it" }]
 requires-python = ">=3.11,<4"
 readme = "README.md"
-dependencies = ["plaster >=1.1.2,<2"]
+license = { text = "MIT License" }
 classifiers = [
     "Framework :: Pyramid",
     "Intended Audience :: System Administrators",
@@ -20,6 +20,7 @@ classifiers = [
     "Topic :: Software Development :: Libraries :: Python Modules",
     "Typing :: Typed",
 ]
+dependencies = ["plaster >=1.1.2,<2"]
 
 [project.urls]
 Homepage = "https://github.com/mardiros/plasted"
@@ -27,7 +28,6 @@ Documentation = "https://github.com/mardiros/plasted/blob/main/README.md"
 Repository = "https://github.com/mardiros/plasted.git"
 Issues = "https://github.com/mardiros/plasted/issues"
 Changelog = "https://github.com/mardiros/plasted/blob/main/CHANGELOG.md"
-
 
 [dependency-groups]
 dev = [
